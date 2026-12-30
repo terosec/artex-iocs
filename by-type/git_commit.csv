@@ -1,0 +1,9 @@
+tipo,indicador,nivel,confianza_origen,no_bloquear,fecha_reporte,fuente,url,notas,novedad
+git_commit,3868d7e207a4113d74c760cb6e1bbb0935bd5516,A,confirmed,,2026-12-16,safedep.io,https://safedep.io/blog/artex-in-the-wild,"SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16",
+git_commit,580eec936f76e2b3b01f7db220f140c21b40b4e0,A,confirmed,,2026-12-16,safedep.io,https://safedep.io/blog/artex-in-the-wild,"SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16",
+git_commit,82ace12c17073e1d23842ab838112b6c44214dbf,A,confirmed,,2026-12-16,safedep.io,https://safedep.io/blog/artex-in-the-wild,"SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16",
+git_commit,82df572dbf498d5686a0a32b4386a97757b9f457,A,confirmed,,2026-12-16,safedep.io,https://safedep.io/blog/artex-in-the-wild,"SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16",
+git_commit,bbed0529d3c77e2f32991376f9a810bd08b69246,A,confirmed,,2026-12-16,safedep.io,https://safedep.io/blog/artex-in-the-wild,"SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16",
+git_commit,d04fbf185059d985a365c16a1ecef0155248d481,A,confirmed,,2026-12-16,safedep.io,https://safedep.io/blog/artex-in-the-wild,"SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16",
+git_commit,de9e155f4362d5cefde55bd10923fc50ce4e0c05,A,confirmed,,2026-12-16,safedep.io,https://safedep.io/blog/artex-in-the-wild,"SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16",
+git_commit,f9728eb49b4c4b62241e7c36f3728254a1af5995,A,confirmed,,2026-12-16,safedep.io,https://safedep.io/blog/artex-in-the-wild,"SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16",

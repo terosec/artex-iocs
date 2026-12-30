@@ -1,0 +1,13 @@
+*.dnslog.cn
+api.anthropic.com
+api.db-ip.com
+api.deepseek.com
+api.keenable.ai
+api.x.ai
+deutz-diagnose.de
+dnslog.cn
+fldubai.com
+oast.me
+open.bigmodel.cn
+us.1024proxy.io:3000
+webhook.site

@@ -1,0 +1,2 @@
+tipo,indicador,nivel,confianza_origen,no_bloquear,fecha_reporte,fuente,url,notas,novedad
+registry_run,WinUpdateE7RH,C,suspected,,2026-12-10,blackpointcyber.com,https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/,"NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX)",

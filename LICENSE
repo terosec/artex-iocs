@@ -1,0 +1,21 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 TeroSec
+
+Esta compilación de indicadores de compromiso (IOCs) asociados a ARTEX se
+comparte para la defensa de la comunidad de ciberseguridad bajo los términos
+de la licencia Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+Texto legal completo:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Atribución de fuentes originales:
+Los indicadores incluidos en este repositorio provienen de reportes, alertas
+e investigaciones públicas de terceros acreditadas en las columnas `fuente` y
+`url` de `ARTEX IOCs.csv`. Cada fuente original mantiene sus propios derechos
+y términos de uso.
+
+Exención de responsabilidad:
+Este material se entrega "tal cual" (AS-IS), sin garantías de ningún tipo.
+Revise siempre las entradas marcadas con `no_bloquear` y los niveles de
+confianza (A/B/C) antes de aplicar bloqueos automatizados en producción.

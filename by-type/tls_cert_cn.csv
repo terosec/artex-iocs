@@ -1,0 +1,3 @@
+tipo,indicador,nivel,confianza_origen,no_bloquear,fecha_reporte,fuente,url,notas,novedad
+tls_cert_cn,"artex-panel (self-signed, issued 2026-12-02)",A,confirmed,,2026-12-12,esentire.com,https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity,NemesIIS ARTEX panel / FleetAgent V8 (eSentire confirmed),
+tls_cert_cn,cdn-metrics.local,C,suspected,,2026-12-10,flare.io,https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions,Flare: Storm-3358 LOLA/ARTEX possible Wisp C2 TLS cert CN on 85.239.144.120,

@@ -1,0 +1,5 @@
+tipo,indicador,nivel,confianza_origen,no_bloquear,fecha_reporte,fuente,url,notas,novedad
+cidr,45.138.12.0/24,A,confirmed,,2026-11-21,NYDFS alert,https://www.dfs.ny.gov/industry_guidance/industry_letters/20261121-cybersecurity-alert-Artex-AI,NYDFS ARTEX industry alert (2026-11-21),
+cidr,92.255.57.0/24,B,medium,,2026-11-13,ThreatDefence (Cisco Talos and ReversingLabs),https://github.com/Cisco-Talos/IOCs/blob/main/2026/11/artex-and-beyond.txt,Hosting range with more than 200 ARTEX-associated addresses in the Cisco Talos and ReversingLabs lists,
+cidr,102.220.160.0/22,C,suspected,,2026-08-27,Exaforce,https://www.exaforce.com/blogs/silent-claimant-artex-aws-data-exfiltration,SILENT CLAIMANT (EXA-2026-001),
+cidr,178.16.54.0/24,C,suspected,,2026-07-09,MalwareMustDie (Spamhaus / URLhaus (segment reputation)),https://urlhaus.abuse.ch/host/178.16.54.12/,"MMD T4: Abuse segment around 178.16.54.129 (Spamhaus SBL/DROP neighbours, URLhaus lures); multi-origin hosting: alert only, never auto-block. WARNING: generic agent or unconfirmed indicator. Also produced by legitimate tools and other attackers. Do not act on this alert alone.",

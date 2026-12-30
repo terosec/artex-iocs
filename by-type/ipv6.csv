@@ -1,0 +1,4 @@
+tipo,indicador,nivel,confianza_origen,no_bloquear,fecha_reporte,fuente,url,notas,novedad
+ipv6,2604:a880:2:d1:0:1:e680:4001,A,confirmed,,2026-12-17,Zafran,https://www.zafran.io/resources/ai-agents-breached-federal-agencies,"Zafran (Dec 17): suspected foreign-intelligence, Chinese-speaking actor used ARTEX against US federal systems (Nov 27-Dec 14) - same host as 138.68.41.165 (IPv6)",
+ipv6,2a09:bac1:76c0:118::4fa:67,A,confirmed,,2026-11-21,NYDFS alert,https://www.dfs.ny.gov/industry_guidance/industry_letters/20261121-cybersecurity-alert-Artex-AI,NYDFS ARTEX industry alert (2026-11-21),
+ipv6,2a09:2dc2:0:5e1c::,C,suspected,,2026-12-14,accenture.github.io,https://accenture.github.io/cyber-intelligence/artex-intrusion/,Accenture APEX US financial-sector intrusion (ScopeWeaver/Wartex ARTEX-derived console),

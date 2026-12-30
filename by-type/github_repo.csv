@@ -1,0 +1,6 @@
+tipo,indicador,nivel,confianza_origen,no_bloquear,fecha_reporte,fuente,url,notas,novedad
+github_repo,adaptnova/ac-ci-probe,A,confirmed,,2026-12-16,safedep.io,https://safedep.io/blog/artex-in-the-wild,"SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16",
+github_repo,adaptnova/ci-verify-1796812476,A,confirmed,,2026-12-16,safedep.io,https://safedep.io/blog/artex-in-the-wild,"SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16",
+github_repo,adaptnova/ci-verify-1796825221,A,confirmed,,2026-12-16,safedep.io,https://safedep.io/blog/artex-in-the-wild,"SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16",
+github_repo,adaptnova/jcode,A,confirmed,,2026-12-16,safedep.io,https://safedep.io/blog/artex-in-the-wild,"SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16",
+github_repo,labc3/ci-verify-20261210,A,confirmed,,2026-12-16,safedep.io,https://safedep.io/blog/artex-in-the-wild,"SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16",

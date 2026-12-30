@@ -1,0 +1,5 @@
+tipo,indicador,nivel,confianza_origen,no_bloquear,fecha_reporte,fuente,url,notas,novedad
+yara_rule,ARTEX_Framework_CrossPlatform,A,confirmed,,2026-12-17,Binary Defense,https://binarydefense.com/resources/blog/the-art-of-exploitation-what-artex-leaves-behind,"Binary Defense Threat Research (published Dec 17, static analysis of three ARTEX x86-64 builds tied to github.com/Autumn-27/artex) - experimental cross-platform YARA rule: PE or ELF header and all four build-invariant Go symbol strings",
+yara_rule,FOG0003_ZQAgent_backdoor,A,confirmed,,2026-11-23,NVISO Labs,https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/,FOG0003 ZQAgent backdoor via ARTEX (NVISO),
+yara_rule,FOG0003_ZQAgent_persistence_cron_root,A,confirmed,,2026-11-23,NVISO Labs,https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/,FOG0003 ZQAgent backdoor via ARTEX (NVISO),
+yara_rule,FOG0003_ZQAgent_persistence_service,A,confirmed,,2026-11-23,NVISO Labs,https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/,FOG0003 ZQAgent backdoor via ARTEX (NVISO),

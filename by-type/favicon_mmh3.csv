@@ -1,0 +1,7 @@
+tipo,indicador,nivel,confianza_origen,no_bloquear,fecha_reporte,fuente,url,notas,novedad
+favicon_mmh3,'-1356779733,A,high,,2026-11-18,ThreatDefence (ReversingLabs),https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks,AntiFox fork console favicon,
+favicon_mmh3,'-1898746557,A,high,,2026-11-21,ThreatDefence (ThreatDefence review of the ARTEX source code),https://github.com/BaaRai/ARTEX,ARTEX console /icon.png and /logo.png (Shodan http.favicon.hash),
+favicon_mmh3,'-397770841,A,high,,2026-11-18,ThreatDefence (ReversingLabs),https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks,AntiFox fork console favicon,
+favicon_mmh3,'-408041191,A,high,,2026-12-13,ThreatDefence (ThreatDefence review of the ARTEX source code),https://github.com/BaaRai/ARTEX,ARTEX console /logo.png since BaaRai/ARTEX b61306f7 (November 22 2026). Older builds served the same file as /icon.png (-1898746557),
+favicon_mmh3,'-576220750,A,high,,2026-11-18,ThreatDefence (ReversingLabs),https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks,ARTEX console favicon (Shodan http.favicon.hash),
+favicon_mmh3,81682008,A,high,,2026-12-13,ThreatDefence (ThreatDefence review of the ARTEX source code),https://github.com/BaaRai/ARTEX,"ARTEX console /icon.png since BaaRai/ARTEX b61306f7 (November 22 2026, web/src/app/icon.png resized). Older builds keep -1898746557. Hashed from a lab build of ad8d12f8",

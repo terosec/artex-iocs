@@ -1,0 +1,9 @@
+tipo,indicador,nivel,confianza_origen,no_bloquear,fecha_reporte,fuente,url,notas,novedad
+ip_port,108.181.48.111:8000,A,confirmed,,2026-12-15,norforge.com,https://norforge.com/blog/camouflaged-artex,NorForge camouflaged ARTEX (Chinese-speaking financially motivated; gift cards + LLM access) [backup location],
+ip_port,23.248.226.250:18099,A,confirmed,,2026-12-04,hunt.io,https://hunt.io/blog/artex-south-korea-bank-infrastructure,South Korea Finance (Unattributed/TAG-217) - Hunt.io infra pivot,
+ip_port,23.248.226.250:8001,A,confirmed,,2026-12-04,hunt.io,https://hunt.io/blog/artex-south-korea-bank-infrastructure,South Korea Finance (Unattributed/TAG-217) - Hunt.io infra pivot,
+ip_port,38.244.50.120:8000,A,confirmed,,2026-12-04,hunt.io,https://hunt.io/blog/artex-south-korea-bank-infrastructure,South Korea Finance (Unattributed/TAG-217) - Hunt.io infra pivot,
+ip_port,185.242.233.68:10800,C,suspected,,2026-12-03,chainstack.com,https://chainstack.com/security-incident-nov-2026/,Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider,
+ip_port,185.242.233.68:39443,C,suspected,,2026-12-03,chainstack.com,https://chainstack.com/security-incident-nov-2026/,Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider,
+ip_port,185.242.233.68:9331,C,suspected,,2026-12-03,chainstack.com,https://chainstack.com/security-incident-nov-2026/,Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider,
+ip_port,213.111.150.229:8787,C,suspected,,2026-12-14,accenture.github.io,https://accenture.github.io/cyber-intelligence/artex-intrusion/,Accenture APEX US financial-sector intrusion (ScopeWeaver/Wartex ARTEX-derived console),

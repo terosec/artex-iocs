@@ -1,0 +1,5 @@
+tipo,indicador,nivel,confianza_origen,no_bloquear,fecha_reporte,fuente,url,notas,novedad
+md5,46e6d7b5ed6f14b6d8d4de59d449e8d6,A,confirmed,,2026-12-03,sophos.com,https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign,"Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign (Oct 9-Nov 11) - AdaptixC2 backdoor msdtc.exe (colocated)",
+md5,8211127a7bc385bc784822d22f69c426,A,confirmed,,2026-11-23,NVISO Labs,https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/,FOG0003 ZQAgent backdoor via ARTEX (NVISO),
+md5,97669d76529bc5efd4fa6506de13fb71,A,confirmed,,2026-11-23,NVISO Labs,https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/,FOG0003 ZQAgent backdoor via ARTEX (NVISO),
+md5,e9a03f331f3d737a2dcf479a54b94fd7,A,confirmed,,2026-11-23,NVISO Labs,https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/,FOG0003 ZQAgent backdoor via ARTEX (NVISO),
