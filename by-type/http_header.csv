@@ -1,4 +1,5 @@
 tipo,indicador,nivel,confianza_origen,no_bloquear,fecha_reporte,fuente,url,notas,novedad
+http_header,"Bearer realm=""artex-mcp""",A,high,,2026-12-02,HECAVEX (código fuente de ARTEX),https://hecavex.com/en/research/artex-autonomous-pentest-framework/,Cabecera WWW-Authenticate de respuesta del servidor MCP en la línea RuoJi6; desactivada por defecto,nuevo 30/12
 http_header,X-ARTX-KEY,A,confirmed,,2026-11-29,Eye Security,https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/,Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) - webshell auth header,
 http_header,X-Artex-Auth: basic,A,confirmed,,2026-12-27,Michael Koczwara (@MichalKoczwara),https://x.com/MichalKoczwara/status/2137153693224984775,Hardcoded HTTP response header set by ARTEX Basic Auth code; 353 hosts on Shodan 2026-12-27,
 http_header,X-Artex-Replay-Nonce,A,confirmed,,2026-12-28,CrowdSec,https://crowdsec.net/blog/detect-block-artex,CrowdSec (Dec 28): ARTEX-specific HTTP header matched by crowdsecurity/generic-agentic-pentest-markers,

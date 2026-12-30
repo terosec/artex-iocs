@@ -1,6 +1,8 @@
 138.68.41.165.sslip.io
 179.43.175.22.nip.io
 213.111.150.229.nip.io
+artex.112.213.123.38.sslip.io
+artex.dwwork.live
 artex.lol
 artex.noog2infra.site
 artex.ok7777.eu.cc
@@ -9,6 +11,7 @@ artxdiag20261106artx.3vd1og.dnslog.cn
 b19b4c30946b.dnslog.cn
 bloonspace.com
 cldbase.us-west-1.rumble.cloud
+darkrelay.stream
 dcd1bvs47are03v1sp1gbospgwt6w9wa8.oast.pro
 direct.xcai.pro
 down.zhzy999.net

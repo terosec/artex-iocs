@@ -1,7 +1,9 @@
 *.dnslog.cn
+api.abliteration.ai
 api.anthropic.com
 api.db-ip.com
 api.deepseek.com
+api.experientiallabs.ai
 api.keenable.ai
 api.x.ai
 deutz-diagnose.de

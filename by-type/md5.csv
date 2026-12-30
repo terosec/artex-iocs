@@ -3,3 +3,4 @@ md5,46e6d7b5ed6f14b6d8d4de59d449e8d6,A,confirmed,,2026-12-03,sophos.com,https://
 md5,8211127a7bc385bc784822d22f69c426,A,confirmed,,2026-11-23,NVISO Labs,https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/,FOG0003 ZQAgent backdoor via ARTEX (NVISO),
 md5,97669d76529bc5efd4fa6506de13fb71,A,confirmed,,2026-11-23,NVISO Labs,https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/,FOG0003 ZQAgent backdoor via ARTEX (NVISO),
 md5,e9a03f331f3d737a2dcf479a54b94fd7,A,confirmed,,2026-11-23,NVISO Labs,https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/,FOG0003 ZQAgent backdoor via ARTEX (NVISO),
+md5,cd3ebd16437d6d3963592f7365dd3980,B,medium,"Huella de favicon, no hash de malware: sirve para buscar consolas, no para bloquear archivos",2026-11-21,Brandefense (Odin),https://brandefense.io/odin-research/reports/white-labeled-ai-offense/,MD5 del favicon que comparten los controladores ARTEX y un fork coreano,nuevo 30/12

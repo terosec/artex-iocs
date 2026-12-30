@@ -78,15 +78,16 @@ def main() -> int:
 
     nb_ipv4 = {r["indicador"].strip() for r in nb_rows if r["tipo"].strip() in ("ipv4", "host")}
     nb_ipv6 = {r["indicador"].strip() for r in nb_rows if r["tipo"].strip() == "ipv6"}
-    nb_domains = {r["indicador"].strip() for r in nb_rows if r["tipo"].strip() == "domain"}
+    nb_domains = {r["indicador"].strip() for r in nb_rows if r["tipo"].strip() in ("domain", "host")}
     nb_urls = {r["indicador"].strip() for r in nb_rows if r["tipo"].strip() == "url"}
 
     write_lines(FEEDS_DIR / "no-bloquear-ipv4.txt", sorted(nb_ipv4, key=ipv4_sort_key))
     write_lines(FEEDS_DIR / "no-bloquear-domains.txt", sorted(nb_domains))
 
-    # 3. Construir mapas deduplicados IPv4 / IPv6 desde ipv4, ipv6 y host
+    # 3. Construir mapas deduplicados IPv4 / IPv6 / hostnames desde ipv4, ipv6, domain y host
     ipv4_levels: dict[str, set[str]] = collections.defaultdict(set)
     ipv6_levels: dict[str, set[str]] = collections.defaultdict(set)
+    domain_levels: dict[str, set[str]] = collections.defaultdict(set)
     cross_nb_hits: list[str] = []
 
     for r in rows:
@@ -110,11 +111,17 @@ def main() -> int:
                 if val in nb_ipv6:
                     continue
                 ipv6_levels[val].add(lv)
+                continue
             except ipaddress.AddressValueError:
                 pass
+        if t in ("domain", "host"):
+            if val in nb_domains:
+                continue
+            domain_levels[val].add(lv)
 
     ipv4_best = {ip: best_level(lvs) for ip, lvs in ipv4_levels.items()}
     ipv6_best = {ip: best_level(lvs) for ip, lvs in ipv6_levels.items()}
+    domain_best = {d: best_level(lvs) for d, lvs in domain_levels.items()}
 
     write_lines(FEEDS_DIR / "ipv4-all.txt", sorted(ipv4_best, key=ipv4_sort_key))
     write_lines(
@@ -156,8 +163,11 @@ def main() -> int:
         return sorted(seen)
 
     write_lines(FEEDS_DIR / "cidr-all.txt", collect_tipo("cidr"))
-    write_lines(FEEDS_DIR / "domains-all.txt", collect_tipo("domain", exclude=nb_domains))
-    write_lines(FEEDS_DIR / "domains-nivel-a.txt", collect_tipo("domain", exclude=nb_domains, nivel_filter={"A"}))
+    write_lines(FEEDS_DIR / "domains-all.txt", sorted(domain_best))
+    write_lines(
+        FEEDS_DIR / "domains-nivel-a.txt",
+        sorted(d for d, lv in domain_best.items() if lv == "A"),
+    )
     write_lines(FEEDS_DIR / "urls-all.txt", collect_tipo("url", exclude=nb_urls))
     write_lines(FEEDS_DIR / "urls-nivel-a.txt", collect_tipo("url", exclude=nb_urls, nivel_filter={"A"}))
     write_lines(FEEDS_DIR / "ip-port-all.txt", collect_tipo("ip_port"))
